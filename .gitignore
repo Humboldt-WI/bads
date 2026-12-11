@@ -6,5 +6,6 @@
 
 # ignore all py-cache files
 **/.pyc
-/tutorial-sessions/__pycache__/
-/tutorial-sessions/archive/
+/exercise-preparation/__pycache__/
+/exercise-preparation/archive/
+/exercise-cases/experiences.md
